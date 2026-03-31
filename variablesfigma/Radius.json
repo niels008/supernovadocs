@@ -1,0 +1,46 @@
+{
+  "round": {
+    "radius": {
+      "none": 0,
+      "xxs": 2,
+      "xs": 4,
+      "sm": 8,
+      "md": 12,
+      "lg": 16,
+      "xl": 24,
+      "xxl": 32,
+      "xxxl": 99
+    },
+    "radii": {
+      "button": 8,
+      "card": 12,
+      "inputs": 4,
+      "list": 8,
+      "listbox": 2,
+      "modal": 24,
+      "panel": 24
+    }
+  },
+  "sharp": {
+    "radius": {
+      "none": 0,
+      "xxs": 0,
+      "xs": 0,
+      "sm": 0,
+      "md": 0,
+      "lg": 0,
+      "xl": 0,
+      "xxl": 0,
+      "xxxl": 0
+    },
+    "radii": {
+      "button": 0,
+      "card": 0,
+      "inputs": 0,
+      "list": 0,
+      "listbox": 0,
+      "modal": 0,
+      "panel": 0
+    }
+  }
+}

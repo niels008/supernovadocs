@@ -1,0 +1,98 @@
+{
+  "a": {
+    "sequential": {
+      "chart-surface-1": "#f6e8c3",
+      "chart-surface-2": "#e5c891",
+      "chart-surface-3": "#d0a969",
+      "chart-surface-4": "#ba8b47",
+      "chart-surface-5": "#a36e29",
+      "chart-surface-6": "#8c510a",
+      "chart-border": "#a36e29"
+    },
+    "diverging": {
+      "chart-surface-start-1": "#8c510a",
+      "chart-surface-start-2": "#ba8b47",
+      "chart-surface-start-3": "#f6e8c3",
+      "chart-surface-end-4": "#c7eae5",
+      "chart-surface-end-5": "#72b6ae",
+      "chart-surface-end-6": "#01665e",
+      "chart-border-start": "#a36e29",
+      "chart-border-end": "#2b8078"
+    },
+    "categorical": {
+      "chart": "#8c510a"
+    }
+  },
+  "b": {
+    "sequential": {
+      "chart-surface-1": "#fee090",
+      "chart-surface-2": "#febf79",
+      "chart-surface-3": "#f99e63",
+      "chart-surface-4": "#f17c4d",
+      "chart-surface-5": "#e5593a",
+      "chart-surface-6": "#d73027",
+      "chart-border": "#d73027"
+    },
+    "diverging": {
+      "chart-surface-start-1": "#c51b7d",
+      "chart-surface-start-2": "#de78ab",
+      "chart-surface-start-3": "#fde0ef",
+      "chart-surface-end-4": "#e6f5d0",
+      "chart-surface-end-5": "#a2d077",
+      "chart-surface-end-6": "#4d9221",
+      "chart-border-start": "#d25294",
+      "chart-border-end": "#4d9221"
+    },
+    "categorical": {
+      "chart": "#d73027"
+    }
+  },
+  "c": {
+    "sequential": {
+      "chart-surface-1": "#fde0ef",
+      "chart-surface-2": "#f3bed9",
+      "chart-surface-3": "#e99cc2",
+      "chart-surface-4": "#de78ab",
+      "chart-surface-5": "#d25294",
+      "chart-surface-6": "#c51b7d",
+      "chart-border": "#d25294"
+    },
+    "diverging": {
+      "chart-surface-start-1": "#d73027",
+      "chart-surface-start-2": "#f17c4d",
+      "chart-surface-start-3": "#fee090",
+      "chart-surface-end-4": "#e0f3f8",
+      "chart-surface-end-5": "#9dc0dd",
+      "chart-surface-end-6": "#4575b4",
+      "chart-border-start": "#d73027",
+      "chart-border-end": "#638ec2"
+    },
+    "categorical": {
+      "chart": "#a06fae"
+    }
+  },
+  "d": {
+    "sequential": {
+      "chart-surface-1": "#e7d4e8",
+      "chart-surface-2": "#ceb2d6",
+      "chart-surface-3": "#b791c2",
+      "chart-surface-4": "#a06fae",
+      "chart-surface-5": "#8b4e99",
+      "chart-surface-6": "#762a83",
+      "chart-border": "#a06fae"
+    },
+    "diverging": {
+      "chart-surface-start-1": "#762a83",
+      "chart-surface-start-2": "#a06fae",
+      "chart-surface-start-3": "#e7d4e8",
+      "chart-surface-end-4": "#e6f5d0",
+      "chart-surface-end-5": "#a2d077",
+      "chart-surface-end-6": "#4d9221",
+      "chart-border-start": "#a06fae",
+      "chart-border-end": "#4d9221"
+    },
+    "categorical": {
+      "chart": "#2b8078"
+    }
+  }
+}

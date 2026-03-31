@@ -1,0 +1,173 @@
+{
+  "$comment": "This is structural design data exported by the Figma Raw plugin. It is formatted to help LLMs (Large Language Models) understand design structures and components from Figma designs.",
+  "name": "Inputs / Search field",
+  "type": "INSTANCE",
+  "componentProperties": {
+    "↳ left#5991:0": {
+      "type": "INSTANCE_SWAP",
+      "value": "20043:121672",
+      "preferredValues": [
+        {
+          "type": "COMPONENT_SET"
+        }
+      ],
+      "displayValue": "20043:121672"
+    },
+    "Icon left#4366:39": {
+      "type": "BOOLEAN",
+      "value": true,
+      "displayValue": true
+    },
+    "Button#4366:0": {
+      "type": "BOOLEAN",
+      "value": false,
+      "displayValue": false
+    },
+    "Type": {
+      "value": "Primary",
+      "type": "VARIANT",
+      "displayValue": "Primary"
+    },
+    "State": {
+      "value": "Enabled",
+      "type": "VARIANT",
+      "displayValue": "Enabled"
+    }
+  },
+  "width": 256,
+  "height": 32,
+  "cornerRadius": 24,
+  "layoutMode": "HORIZONTAL",
+  "primaryAxisSizingMode": "FIXED",
+  "counterAxisSizingMode": "FIXED",
+  "primaryAxisAlignItems": "MIN",
+  "counterAxisAlignItems": "CENTER",
+  "paddingLeft": {
+    "name": "padding/lg",
+    "fullName": "padding/lg",
+    "actualValue": 16
+  },
+  "paddingRight": {
+    "name": "padding/lg",
+    "fullName": "padding/lg",
+    "actualValue": 16
+  },
+  "itemSpacing": {
+    "name": "padding/sm",
+    "fullName": "padding/sm",
+    "actualValue": 8
+  },
+  "fills": [
+    {
+      "name": "search/brand/surface-enabled",
+      "fullName": "search/brand/surface-enabled",
+      "actualValue": {
+        "type": "SOLID",
+        "opacity": 1,
+        "color": {
+          "r": 1,
+          "g": 1,
+          "b": 1,
+          "a": 1,
+          "hex": "#ffffff"
+        }
+      }
+    }
+  ],
+  "strokes": [
+    {
+      "name": "search/brand/border-enabled",
+      "fullName": "search/brand/border-enabled",
+      "actualValue": {
+        "type": "SOLID",
+        "opacity": 1,
+        "color": {
+          "r": 0.30588236451148987,
+          "g": 0.6117647290229797,
+          "b": 0.3294117748737335,
+          "a": 1,
+          "hex": "#4e9c54"
+        }
+      }
+    }
+  ],
+  "strokeWeight": 1,
+  "strokeAlign": "INSIDE",
+  "strokeCap": "NONE",
+  "strokeJoin": "MITER",
+  "effects": [
+    {
+      "type": "DROP_SHADOW",
+      "radius": 4,
+      "spread": 0,
+      "offset": {
+        "x": 0,
+        "y": 2
+      },
+      "color": {
+        "r": 0.1921568661928177,
+        "g": 0.3843137323856354,
+        "b": 0.2705882489681244,
+        "a": 0.1599999964237213,
+        "hex": "#31624529"
+      }
+    }
+  ],
+  "effectStyle": {
+    "name": "shadow/brand-elevation-1",
+    "fullName": "[Library] shadow/brand-elevation-1",
+    "description": "",
+    "remote": true
+  },
+  "paddingTop": {
+    "name": "padding/none",
+    "fullName": "padding/none"
+  },
+  "paddingBottom": {
+    "name": "padding/none",
+    "fullName": "padding/none"
+  },
+  "topLeftRadius": {
+    "name": "radius/rounded-xl",
+    "fullName": "radius/rounded-xl"
+  },
+  "topRightRadius": {
+    "name": "radius/rounded-xl",
+    "fullName": "radius/rounded-xl"
+  },
+  "bottomLeftRadius": {
+    "name": "radius/rounded-xl",
+    "fullName": "radius/rounded-xl"
+  },
+  "bottomRightRadius": {
+    "name": "radius/rounded-xl",
+    "fullName": "radius/rounded-xl"
+  },
+  "strokeTopWeight": {
+    "name": "border-width/sm",
+    "fullName": "border-width/sm"
+  },
+  "strokeBottomWeight": {
+    "name": "border-width/sm",
+    "fullName": "border-width/sm"
+  },
+  "strokeLeftWeight": {
+    "name": "border-width/sm",
+    "fullName": "border-width/sm"
+  },
+  "strokeRightWeight": {
+    "name": "border-width/sm",
+    "fullName": "border-width/sm"
+  },
+  "mainComponent": {
+    "name": "Type=Primary, State=Enabled"
+  },
+  "textContent": [
+    {
+      "name": "Placeholder",
+      "text": "Search...",
+      "path": "Inputs / Search field/Label/Placeholder",
+      "nodeType": "TEXT"
+    }
+  ]
+}

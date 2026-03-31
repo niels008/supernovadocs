@@ -1,0 +1,313 @@
+{
+  "$comment": "This is structural design data exported by the Figma Raw plugin. It is formatted to help LLMs (Large Language Models) understand design structures and components from Figma designs.",
+  "name": "Button standard confirmatory",
+  "type": "INSTANCE",
+  "componentProperties": {
+    "↳ right 2#6483:94": {
+      "type": "INSTANCE_SWAP",
+      "value": "1:21193",
+      "displayValue": "1:21193"
+    },
+    "↳ left #1795:84": {
+      "type": "INSTANCE_SWAP",
+      "value": "14947:135660",
+      "displayValue": "14947:135660"
+    },
+    "↳ right#1795:63": {
+      "type": "INSTANCE_SWAP",
+      "value": "1:21193",
+      "displayValue": "1:21193"
+    },
+    "Icon right#1795:42": {
+      "type": "BOOLEAN",
+      "value": false,
+      "displayValue": false
+    },
+    "↳ left  2#6483:53": {
+      "type": "INSTANCE_SWAP",
+      "value": "14947:135661",
+      "displayValue": "14947:135661"
+    },
+    "Icon left#1795:21": {
+      "type": "BOOLEAN",
+      "value": false,
+      "displayValue": false
+    },
+    "Type": {
+      "value": "Primary",
+      "type": "VARIANT",
+      "displayValue": "Primary"
+    },
+    "Size": {
+      "value": "Small",
+      "type": "VARIANT",
+      "displayValue": "Small"
+    },
+    "State": {
+      "value": "Enabled",
+      "type": "VARIANT",
+      "displayValue": "Enabled"
+    },
+    "Disabled": {
+      "value": "False",
+      "type": "VARIANT",
+      "displayValue": "False"
+    },
+    "Transparent": {
+      "value": "False",
+      "type": "VARIANT",
+      "displayValue": "False"
+    }
+  },
+  "width": 128,
+  "height": {
+    "name": "width/7",
+    "fullName": "width/7"
+  },
+  "cornerRadius": 8,
+  "layoutMode": "HORIZONTAL",
+  "primaryAxisSizingMode": "FIXED",
+  "counterAxisSizingMode": "FIXED",
+  "primaryAxisAlignItems": "CENTER",
+  "counterAxisAlignItems": "CENTER",
+  "paddingLeft": {
+    "name": "padding/lg",
+    "fullName": "padding/lg",
+    "actualValue": 16
+  },
+  "paddingRight": {
+    "name": "padding/lg",
+    "fullName": "padding/lg",
+    "actualValue": 16
+  },
+  "itemSpacing": {
+    "name": "padding/sm",
+    "fullName": "padding/sm",
+    "actualValue": 8
+  },
+  "fills": [
+    {
+      "name": "button-confirmatory/primary/surface-enabled",
+      "fullName": "button-confirmatory/primary/surface-enabled",
+      "actualValue": {
+        "type": "SOLID",
+        "opacity": 1,
+        "color": {
+          "r": 0.1764705926179886,
+          "g": 0.43921568989753723,
+          "b": 0.2823529541492462,
+          "a": 1,
+          "hex": "#2d7048"
+        }
+      }
+    }
+  ],
+  "strokes": [
+    {
+      "name": "button-confirmatory/primary/border-enabled",
+      "fullName": "button-confirmatory/primary/border-enabled",
+      "actualValue": {
+        "type": "SOLID",
+        "opacity": 1,
+        "color": {
+          "r": 0.1764705926179886,
+          "g": 0.43921568989753723,
+          "b": 0.2823529541492462,
+          "a": 1,
+          "hex": "#2d7048"
+        }
+      }
+    }
+  ],
+  "strokeWeight": 1,
+  "strokeAlign": "INSIDE",
+  "strokeCap": "NONE",
+  "strokeJoin": "MITER",
+  "effects": [
+    {
+      "type": "DROP_SHADOW",
+      "radius": 4,
+      "spread": 0,
+      "offset": {
+        "x": 0,
+        "y": 2
+      },
+      "color": {
+        "r": 0.1921568661928177,
+        "g": 0.3843137323856354,
+        "b": 0.2705882489681244,
+        "a": 0.1599999964237213,
+        "hex": "#31624529"
+      }
+    }
+  ],
+  "effectStyle": {
+    "name": "shadow/brand-elevation-1",
+    "fullName": "[Library] shadow/brand-elevation-1",
+    "description": "",
+    "remote": true
+  },
+  "paddingTop": {
+    "name": "padding/none",
+    "fullName": "padding/none"
+  },
+  "paddingBottom": {
+    "name": "padding/none",
+    "fullName": "padding/none"
+  },
+  "topLeftRadius": {
+    "name": "radii/button",
+    "fullName": "radii/button"
+  },
+  "topRightRadius": {
+    "name": "radii/button",
+    "fullName": "radii/button"
+  },
+  "bottomLeftRadius": {
+    "name": "radii/button",
+    "fullName": "radii/button"
+  },
+  "bottomRightRadius": {
+    "name": "radii/button",
+    "fullName": "radii/button"
+  },
+  "strokeTopWeight": {
+    "name": "border-width/sm",
+    "fullName": "border-width/sm"
+  },
+  "strokeBottomWeight": {
+    "name": "border-width/sm",
+    "fullName": "border-width/sm"
+  },
+  "strokeLeftWeight": {
+    "name": "border-width/sm",
+    "fullName": "border-width/sm"
+  },
+  "strokeRightWeight": {
+    "name": "border-width/sm",
+    "fullName": "border-width/sm"
+  },
+  "mainComponent": {
+    "name": "Type=Primary, Size=Small, State=Enabled, Disabled=False, Transparent=False"
+  },
+  "children": [
+    {
+      "name": "dyn-icon-file",
+      "type": "INSTANCE",
+      "skippedByOptimize": true
+    },
+    {
+      "name": "Label",
+      "type": "TEXT",
+      "width": 45,
+      "height": 10,
+      "fills": [
+        {
+          "name": "button-confirmatory/primary/text-default",
+          "fullName": "button-confirmatory/primary/text-default",
+          "actualValue": {
+            "type": "SOLID",
+            "opacity": 1,
+            "color": {
+              "r": 1,
+              "g": 1,
+              "b": 1,
+              "a": 1,
+              "hex": "#ffffff"
+            }
+          }
+        }
+      ],
+      "strokeWeight": 1,
+      "strokeAlign": "OUTSIDE",
+      "strokeCap": "NONE",
+      "strokeJoin": "MITER",
+      "textStyle": {
+        "name": "contextual/regular/body-sm",
+        "fullName": "[Library] contextual/regular/body-sm",
+        "description": "Suitable for small body text.",
+        "remote": true
+      },
+      "variables": {
+        "fills": [
+          {
+            "name": "button-confirmatory/primary/text-default",
+            "fullName": "button-confirmatory/primary/text-default",
+            "actualValue": {
+              "type": "SOLID",
+              "opacity": 1,
+              "color": {
+                "r": 1,
+                "g": 1,
+                "b": 1,
+                "a": 1,
+                "hex": "#ffffff"
+              }
+            }
+          }
+        ],
+        "fontSize": [
+          {
+            "name": "Variable #689:135",
+            "fullName": "Variable #689:135",
+            "notFound": true
+          }
+        ],
+        "fontFamily": [
+          {
+            "name": "Variable #689:138",
+            "fullName": "Variable #689:138",
+            "notFound": true
+          }
+        ],
+        "fontWeight": [
+          {
+            "name": "Variable #689:141",
+            "fullName": "Variable #689:141",
+            "notFound": true
+          }
+        ]
+      },
+      "fontSize": 14,
+      "fontFamily": [
+        {
+          "name": "Variable #689:138",
+          "fullName": "Variable #689:138",
+          "notFound": true
+        }
+      ],
+      "fontWeight": 400,
+      "characters": "Button",
+      "fontName": {
+        "family": "Open Sans",
+        "style": "Regular"
+      },
+      "letterSpacing": {
+        "unit": "PERCENT",
+        "value": 0
+      },
+      "lineHeight": {
+        "unit": "AUTO"
+      },
+      "textAlignHorizontal": "CENTER",
+      "textAlignVertical": "CENTER",
+      "textAutoResize": "WIDTH_AND_HEIGHT",
+      "textCase": "ORIGINAL",
+      "textDecoration": "NONE",
+      "textStyleName": "Text Style f94f5ada..."
+    },
+    {
+      "name": "Icon",
+      "type": "INSTANCE",
+      "skippedByOptimize": true
+    }
+  ],
+  "textContent": [
+    {
+      "name": "Label",
+      "text": "Button",
+      "path": "Button standard confirmatory/Label",
+      "nodeType": "TEXT"
+    }
+  ]
+}

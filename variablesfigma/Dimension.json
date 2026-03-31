@@ -1,0 +1,17 @@
+{
+  "small": {
+    "dimension": {
+      "size": 32
+    }
+  },
+  "medium": {
+    "dimension": {
+      "size": 40
+    }
+  },
+  "large": {
+    "dimension": {
+      "size": 48
+    }
+  }
+}

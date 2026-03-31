@@ -1,0 +1,26 @@
+{
+  "primary": {
+    "pictogram": {
+      "stroke-default": "#494a4a",
+      "stroke-emphasis": "#116fae",
+      "fill-default": "rgba(73, 74, 74, 0.0800)",
+      "fill-emphasis": "rgba(17, 111, 174, 0.2400)"
+    }
+  },
+  "secondary": {
+    "pictogram": {
+      "stroke-default": "#494a4a",
+      "stroke-emphasis": "#4e9c54",
+      "fill-default": "rgba(73, 74, 74, 0.0800)",
+      "fill-emphasis": "rgba(78, 156, 84, 0.2400)"
+    }
+  },
+  "tertiary": {
+    "pictogram": {
+      "stroke-default": "#494a4a",
+      "stroke-emphasis": "#7365b8",
+      "fill-default": "rgba(73, 74, 74, 0.0800)",
+      "fill-emphasis": "rgba(115, 101, 184, 0.2400)"
+    }
+  }
+}

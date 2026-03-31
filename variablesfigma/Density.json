@@ -1,0 +1,38 @@
+{
+  "condensed": {
+    "density": {
+      "padding-height": 8,
+      "height": 32
+    },
+    "size": {
+      "wh-42": 42
+    }
+  },
+  "default": {
+    "density": {
+      "padding-height": 12,
+      "height": 40
+    },
+    "size": {
+      "wh-42": 42
+    }
+  },
+  "regular": {
+    "density": {
+      "padding-height": 16,
+      "height": 48
+    },
+    "size": {
+      "wh-42": 42
+    }
+  },
+  "relaxed": {
+    "density": {
+      "padding-height": 20,
+      "height": 56
+    },
+    "size": {
+      "wh-42": 42
+    }
+  }
+}
